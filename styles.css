@@ -1,0 +1,186 @@
+	*{
+		margin: 0;
+		padding: 0;
+	}
+	body{
+		min-height: 100vh;
+		background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://i.redd.it/khgjlgq3cura1.jpg");
+		background-size: cover;
+		background-repeat: no-repeat;
+		background-position: center;
+		font-family: 'Segoe UI';
+		background-attachment: fixed;
+		margin: 0;
+		padding: 0;
+	}
+	nav{
+		background-color: rgba(0,0,0,0.3);
+		padding: 10px 20px;
+	}
+	nav ul{
+		width: 100%;
+		list-style: none;
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+		flex-wrap: wrap;
+	}
+	nav a{
+		font-size: clamp(16px, 2vw, 28px);
+		height: 50px;
+		padding: 0 30px;
+		text-decoration: none;
+		display: flex;
+		align-items: center;
+		color: gold;
+	}
+	nav a:hover{
+		color: white;
+		background-color: firebrick;
+	}
+	.stripe-text{
+		font-size: clamp(32px, 8vw, 90px);
+		font-weight: bold;
+		background: linear-gradient(
+			to right,
+			red 0% 33%,
+			blue 34% 47%,
+			white 50% 63%,
+			yellow 67% 100%
+		);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		text-align: center;
+		margin-top: 100px;
+	}
+	html{
+		scroll-behavior: smooth;
+	}
+	section{
+		padding: 80px 20px;
+	}
+	.sidebar{
+		position: fixed;
+		top: 0;
+		right: 0;
+		height: 100vh;
+		width: 250px;
+		z-index: 999;
+		backdrop-filter: blur(10px);
+		flex-direction: column;
+		align-items: flex-start;
+		justify-content: flex-start;
+		display: none;
+	}
+	.sidebar li{
+		width:100%;
+	}
+	.sidebar a{
+		width:100%;
+	}
+	.menu-button{
+		display: none;
+	}
+	@media(max-width: 991px){
+		.hideOnMobile{
+			display: none;
+		}
+		.menu-button{
+			display: block;
+		}
+	}
+	@media(max-width: 400px){
+		.sidebar{
+			width: 100%;
+		}
+	}	
+	#home{
+		min-height: 80vh;
+	}
+	#about{
+		min-height: 100vh;
+		line-height: 8vh;
+		font-size: 35px;
+		text-align: center;
+	}
+	#cuisine{
+		min-height: 100vh;
+		font-size: 35px;
+		text-align: center;
+	}
+	.card-container{
+		display: flex;
+		justify-content: center;
+		gap: 20px;
+		flex-wrap: wrap;
+		padding: 10px;
+	}
+	.card img{
+		width: 100%;
+		height: 300px;
+	}
+	@media (max-width: 800px){
+		.card-container {
+			flex-direction: column;
+			align-items: center;
+		}
+	}
+	#attraction{
+		min-height: 100vh;
+		font-size: 35px;
+		text-align: center;
+	}
+	.grid-container{
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 300px));
+		gap: 20px;
+		justify-content: center;
+	}
+	.grid-container img{
+		width: 100%;
+		height: auto;
+	}
+	#gallery{
+		min-height: 100vh;
+		font-size: 35px;
+		text-align: center;
+	}
+	.grid-container2{
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+		gap: 10px;
+		justify-content: center;
+	}
+	.grid-container2 img{
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+	.grid-container2 div{
+		border: 1px solid black;
+		overflow: hidden;
+	}
+	footer{
+		text-align: center;
+		padding: 30px 20px;
+		color: white;
+		background: rgba(0,0,0,0.7)
+	}
+	footer svg{
+		fill: white;
+		margin: 0 12px;
+		width: 22px;
+		height: 22px;
+		transition: 0.3s;
+	}
+	footer svg:hover{
+		fill: gold;
+		transform: scale(1.2);
+	}
+	.menu-button a{
+		color: white;
+	}
+	.menu-button svg{
+		fill: white;
+	}
